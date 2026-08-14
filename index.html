@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Bella — Salão de Beleza | Cortes, Coloração e Tratamentos</title>
+<meta name="description" content="Studio Bella: salão de beleza com cortes, coloração, tratamentos capilares e produtos exclusivos. Agende seu horário pelo WhatsApp.">
+<meta property="og:title" content="Studio Bella — Salão de Beleza">
+<meta property="og:description" content="Cortes, coloração e tratamentos com hora marcada.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Karla:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{rose:{50:'#fdf5f6',100:'#fbe9ec',200:'#f4cdd5',400:'#d98ba0',600:'#b06079',800:'#6d2f43'},cream:'#fffaf7'},fontFamily:{display:['"Cormorant Garamond"','serif'],body:['Karla','sans-serif']}}}}
+</script>
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body class="font-body bg-cream text-rose-800 antialiased">
+
+<header class="fixed inset-x-0 top-0 z-50 backdrop-blur bg-cream/80 border-b border-rose-100">
+  <div class="mx-auto max-w-6xl px-6 h-20 flex items-center justify-between">
+    <a href="#" class="font-display text-2xl tracking-wide">Studio <em class="text-rose-400 not-italic">Bella</em></a>
+    <nav class="hidden md:flex gap-8 text-sm">
+      <a href="#servicos" class="hover:text-rose-400">Serviços</a>
+      <a href="#galeria" class="hover:text-rose-400">Galeria</a>
+      <a href="#produtos" class="hover:text-rose-400">Produtos</a>
+      <a href="#contato" class="hover:text-rose-400">Contato</a>
+    </nav>
+    <a href="#agendar" class="rounded-full bg-rose-600 px-5 py-2.5 text-sm text-white hover:bg-rose-800 transition">Agendar horário</a>
+  </div>
+</header>
+
+<section class="pt-32 pb-20 md:pt-44 md:pb-28">
+  <div class="mx-auto max-w-6xl px-6 grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <p class="uppercase tracking-[0.3em] text-xs text-rose-400 mb-5">Hair &amp; Beauty Studio</p>
+      <h1 class="font-display text-5xl md:text-6xl leading-[1.05]">Seu cabelo merece um ritual, não uma pressa.</h1>
+      <p class="mt-6 text-rose-800/70 max-w-md">Cortes autorais, coloração personalizada e tratamentos de recuperação em um espaço pensado para o seu tempo.</p>
+      <div class="mt-9 flex flex-wrap gap-3">
+        <a href="#agendar" class="rounded-full bg-rose-600 px-7 py-3.5 text-white text-sm hover:bg-rose-800 transition">Agendar pelo WhatsApp</a>
+        <a href="#servicos" class="rounded-full border border-rose-200 px-7 py-3.5 text-sm hover:bg-rose-100 transition">Ver serviços</a>
+      </div>
+      <div class="mt-10 flex gap-8 text-sm text-rose-800/60">
+        <div><span class="block font-display text-3xl text-rose-600">12</span> anos de estúdio</div>
+        <div><span class="block font-display text-3xl text-rose-600">4.9</span> avaliação Google</div>
+        <div><span class="block font-display text-3xl text-rose-600">6</span> profissionais</div>
+      </div>
+    </div>
+    <div class="relative">
+      <div class="aspect-[4/5] rounded-[3rem] overflow-hidden shadow-2xl shadow-rose-200">
+        <img src="https://picsum.photos/seed/bellahero/800/1000" alt="Cliente no salão Studio Bella" class="h-full w-full object-cover">
+      </div>
+      <div class="absolute -bottom-6 -left-6 hidden sm:block bg-white rounded-3xl px-6 py-5 shadow-xl border border-rose-100">
+        <p class="font-display text-xl">Hora marcada</p>
+        <p class="text-xs text-rose-800/60">Sem espera, sem fila</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="servicos" class="py-20 bg-rose-50">
+  <div class="mx-auto max-w-6xl px-6">
+    <h2 class="font-display text-4xl mb-3">Serviços</h2>
+    <p class="text-rose-800/60 mb-12">Valores a partir de. Consulta de diagnóstico gratuita.</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-white rounded-3xl p-8 border border-rose-100"><h3 class="font-display text-2xl">Corte autoral</h3><p class="mt-3 text-sm text-rose-800/60">Visagismo e finalização inclusa.</p><p class="mt-6 text-rose-600 font-semibold">R$ 120</p></div>
+      <div class="bg-white rounded-3xl p-8 border border-rose-100"><h3 class="font-display text-2xl">Coloração</h3><p class="mt-3 text-sm text-rose-800/60">Loiros, morenas iluminadas e correções.</p><p class="mt-6 text-rose-600 font-semibold">R$ 320</p></div>
+      <div class="bg-white rounded-3xl p-8 border border-rose-100"><h3 class="font-display text-2xl">Tratamento</h3><p class="mt-3 text-sm text-rose-800/60">Reconstrução, botox capilar e hidratação.</p><p class="mt-6 text-rose-600 font-semibold">R$ 180</p></div>
+      <div class="bg-white rounded-3xl p-8 border border-rose-100"><h3 class="font-display text-2xl">Penteados</h3><p class="mt-3 text-sm text-rose-800/60">Noivas, madrinhas e formaturas.</p><p class="mt-6 text-rose-600 font-semibold">R$ 250</p></div>
+      <div class="bg-white rounded-3xl p-8 border border-rose-100"><h3 class="font-display text-2xl">Manicure</h3><p class="mt-3 text-sm text-rose-800/60">Spa das mãos e esmaltação em gel.</p><p class="mt-6 text-rose-600 font-semibold">R$ 70</p></div>
+      <div class="bg-white rounded-3xl p-8 border border-rose-100"><h3 class="font-display text-2xl">Maquiagem</h3><p class="mt-3 text-sm text-rose-800/60">Social, festas e ensaios fotográficos.</p><p class="mt-6 text-rose-600 font-semibold">R$ 190</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="galeria" class="py-20">
+  <div class="mx-auto max-w-6xl px-6">
+    <h2 class="font-display text-4xl mb-10">Nossos trabalhos</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <img src="https://picsum.photos/seed/bella1/600/800" alt="Trabalho de coloração" class="rounded-2xl object-cover aspect-[3/4] w-full">
+      <img src="https://picsum.photos/seed/bella2/600/800" alt="Corte feminino" class="rounded-2xl object-cover aspect-[3/4] w-full md:mt-8">
+      <img src="https://picsum.photos/seed/bella3/600/800" alt="Penteado de noiva" class="rounded-2xl object-cover aspect-[3/4] w-full">
+      <img src="https://picsum.photos/seed/bella4/600/800" alt="Tratamento capilar" class="rounded-2xl object-cover aspect-[3/4] w-full md:mt-8">
+    </div>
+  </div>
+</section>
+
+<section id="produtos" class="py-20 bg-rose-50">
+  <div class="mx-auto max-w-6xl px-6">
+    <h2 class="font-display text-4xl mb-10">Produtos que usamos e indicamos</h2>
+    <div class="grid sm:grid-cols-3 gap-6">
+      <div class="bg-white rounded-3xl overflow-hidden border border-rose-100"><img src="https://picsum.photos/seed/prod1/600/500" alt="Shampoo profissional" class="w-full aspect-[6/5] object-cover"><div class="p-6"><h3 class="font-display text-xl">Linha Nutrição</h3><p class="text-sm text-rose-800/60 mt-2">Shampoo + máscara para cabelos secos.</p></div></div>
+      <div class="bg-white rounded-3xl overflow-hidden border border-rose-100"><img src="https://picsum.photos/seed/prod2/600/500" alt="Óleo capilar" class="w-full aspect-[6/5] object-cover"><div class="p-6"><h3 class="font-display text-xl">Óleo Finalizador</h3><p class="text-sm text-rose-800/60 mt-2">Brilho e proteção térmica diária.</p></div></div>
+      <div class="bg-white rounded-3xl overflow-hidden border border-rose-100"><img src="https://picsum.photos/seed/prod3/600/500" alt="Máscara matizadora" class="w-full aspect-[6/5] object-cover"><div class="p-6"><h3 class="font-display text-xl">Matizador Blond</h3><p class="text-sm text-rose-800/60 mt-2">Mantém o loiro sem amarelado.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="agendar" class="py-24">
+  <div class="mx-auto max-w-3xl px-6 text-center">
+    <h2 class="font-display text-4xl md:text-5xl">Vamos cuidar do seu cabelo?</h2>
+    <p class="mt-4 text-rose-800/60">Agenda aberta de terça a sábado, das 9h às 19h.</p>
+    <a href="https://wa.me/5500000000000" class="mt-8 inline-block rounded-full bg-rose-600 px-10 py-4 text-white hover:bg-rose-800 transition">Agendar meu horário</a>
+  </div>
+</section>
+
+<footer id="contato" class="border-t border-rose-100 py-10 text-sm text-rose-800/60">
+  <div class="mx-auto max-w-6xl px-6 flex flex-col sm:flex-row gap-4 justify-between">
+    <p>© Studio Bella — Rua das Acácias, 210 · São Paulo</p>
+    <p>(11) 90000-0000 · @studiobella</p>
+  </div>
+</footer>
+</body>
+</html>
